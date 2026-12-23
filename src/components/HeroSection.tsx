@@ -13,14 +13,8 @@ export function HeroSection({ onOpenModal }: HeroSectionProps) {
   return (
     <section id="home" className="relative w-full overflow-hidden bg-[#303542]">
       <div className="relative w-full pb-14 sm:pb-16 lg:min-h-[960px] lg:pb-20">
-        {/* Full-bleed Hero Background Image blended over #303542 and #737373 */}
-        <div
-          className="pointer-events-none absolute inset-0 z-0"
-          style={{
-            background:
-              "linear-gradient(115deg, #303542 0%, #303542 42%, #737373 100%)",
-          }}
-        >
+        {/* Full-bleed Hero Background Image over pure #303542 (matching Figma Mask group) */}
+        <div className="pointer-events-none absolute inset-0 z-0 bg-[#303542]">
           <Image
             src="/assets/hero-bg.png"
             alt="Urban development and financial growth backdrop"
@@ -33,7 +27,7 @@ export function HeroSection({ onOpenModal }: HeroSectionProps) {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(95deg, rgba(48, 53, 66, 0.72) 0%, rgba(48, 53, 66, 0.34) 55%, rgba(115, 115, 115, 0.12) 100%)",
+                "linear-gradient(95deg, rgba(24, 27, 35, 0.45) 0%, rgba(48, 53, 66, 0.15) 55%, rgba(48, 53, 66, 0) 100%)",
             }}
           />
         </div>
