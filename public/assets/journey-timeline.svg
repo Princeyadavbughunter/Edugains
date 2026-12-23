@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="818" height="30.0001" viewBox="0 0 818 30.0001" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 66">
+<path id="Vector 55" d="M6 15.0002H805" stroke-width="4" stroke="url(#paint0_linear_0_15)"/>
+<ellipse id="Ellipse 4" cx="14" cy="14.0002" rx="14" ry="14" fill="#447D7E"/>
+<ellipse id="Ellipse 6" cx="488" cy="15.0001" rx="14" ry="15" fill="#447D7E"/>
+<ellipse id="Ellipse 8" cx="330" cy="15" rx="14" ry="15" fill="#447D7E"/>
+<ellipse id="Ellipse 9" cx="804" cy="14.0001" rx="14" ry="14" fill="#447D7E"/>
+<ellipse id="Ellipse 5" cx="172" cy="14.0002" rx="14" ry="14" fill="#CDAA67"/>
+<ellipse id="Ellipse 7" cx="646" cy="14.0001" rx="14" ry="14" fill="#447D7E"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_15" x1="6" y1="15.5002" x2="805" y2="15.5002" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2E323D"/>
+<stop offset="1" stop-color="#447D7E"/>
+</linearGradient>
+</defs>
+</svg>
