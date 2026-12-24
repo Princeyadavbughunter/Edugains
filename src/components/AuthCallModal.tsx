@@ -27,7 +27,7 @@ export function AuthCallModal({ mode, onClose }: AuthCallModalProps) {
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md rounded-[28px] border border-white/15 bg-[#2e323d] p-7 text-white shadow-2xl"
+        className="animate-modal-in w-full max-w-md rounded-[28px] border border-white/15 bg-[#2e323d] p-7 text-white shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">

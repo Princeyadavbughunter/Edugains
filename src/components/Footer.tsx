@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { Reveal } from "./MotionPrimitives";
 
 const FOOTER_LINKS = [
   { label: "Home", href: "#home" },
@@ -15,7 +18,7 @@ export function Footer() {
       id="contact"
       className="bg-[#f2f0ed] px-3 pb-4 sm:px-5 sm:pb-6 lg:px-[21px] lg:pb-8"
     >
-      <div className="mx-auto max-w-[1898px] rounded-[30px] bg-[#2e323d] px-6 py-12 text-white sm:px-12 lg:px-20 lg:py-16">
+      <Reveal className="mx-auto max-w-[1898px] rounded-[30px] bg-[#2e323d] px-6 py-12 text-white shadow-[0_20px_50px_-14px_rgba(18,22,30,0.45)] sm:px-12 lg:px-20 lg:py-16">
         {/* Top Row: Brand Info + 3 Teal Contact Cards */}
         <div className="flex flex-col gap-10 xl:flex-row xl:items-start xl:justify-between">
           {/* Brand Summary */}
@@ -32,7 +35,7 @@ export function Footer() {
           {/* 3 Teal Contact Cards */}
           <div className="grid flex-1 grid-cols-1 gap-5 md:grid-cols-3 xl:max-w-[1190px]">
             {/* Mail Us */}
-            <div className="flex min-h-[205px] flex-col justify-center rounded-[28px] bg-[#447d7e] p-7 shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] sm:min-h-[227px] sm:px-9">
+            <div className="group flex min-h-[205px] flex-col justify-center rounded-[28px] bg-[#447d7e] p-7 shadow-[0_12px_28px_-6px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#4b898a] hover:shadow-[0_20px_38px_-8px_rgba(0,0,0,0.4)] sm:min-h-[227px] sm:px-9">
               <h3 className="text-[22px] font-bold text-[#cdaa67] sm:text-[24px]">
                 Mail Us
               </h3>
@@ -42,7 +45,7 @@ export function Footer() {
                   alt=""
                   width={32}
                   height={32}
-                  className="h-8 w-8 shrink-0"
+                  className="h-8 w-8 shrink-0 transition-transform duration-300 group-hover:scale-110"
                 />
                 <div className="min-w-0">
                   <a
@@ -59,7 +62,7 @@ export function Footer() {
             </div>
 
             {/* Call Us */}
-            <div className="flex min-h-[205px] flex-col justify-center rounded-[28px] bg-[#447d7e] p-7 shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] sm:min-h-[227px] sm:px-9">
+            <div className="group flex min-h-[205px] flex-col justify-center rounded-[28px] bg-[#447d7e] p-7 shadow-[0_12px_28px_-6px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#4b898a] hover:shadow-[0_20px_38px_-8px_rgba(0,0,0,0.4)] sm:min-h-[227px] sm:px-9">
               <h3 className="text-[22px] font-bold text-[#cdaa67] sm:text-[24px]">
                 Call Us
               </h3>
@@ -69,7 +72,7 @@ export function Footer() {
                   alt=""
                   width={28}
                   height={28}
-                  className="h-7 w-7 shrink-0"
+                  className="h-7 w-7 shrink-0 transition-transform duration-300 group-hover:scale-110"
                 />
                 <div className="text-[17px] leading-[1.5] text-[#f2f2f2] sm:text-[18px]">
                   <a href="tel:02261234717" className="block hover:underline">
@@ -83,7 +86,7 @@ export function Footer() {
             </div>
 
             {/* Visit Us */}
-            <div className="flex min-h-[205px] flex-col justify-center rounded-[28px] bg-[#447d7e] p-7 shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] sm:min-h-[227px] sm:px-8">
+            <div className="group flex min-h-[205px] flex-col justify-center rounded-[28px] bg-[#447d7e] p-7 shadow-[0_12px_28px_-6px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1.5 hover:bg-[#4b898a] hover:shadow-[0_20px_38px_-8px_rgba(0,0,0,0.4)] sm:min-h-[227px] sm:px-8">
               <h3 className="text-[22px] font-bold text-[#cdaa67] sm:text-[24px]">
                 Visit Us
               </h3>
@@ -93,7 +96,7 @@ export function Footer() {
                   alt=""
                   width={22}
                   height={26}
-                  className="mt-1 h-[26px] w-[22px] shrink-0"
+                  className="mt-1 h-[26px] w-[22px] shrink-0 transition-transform duration-300 group-hover:scale-110"
                 />
                 <p className="text-[16px] leading-[1.5] text-[#f2f2f2] sm:text-[17px]">
                   204, Saurabh building, Andheri-Kurla Road, Andheri East,
@@ -135,7 +138,7 @@ export function Footer() {
             Copyright 2026 @Edugains All Right Reserved
           </p>
         </div>
-      </div>
+      </Reveal>
     </footer>
   );
 }
